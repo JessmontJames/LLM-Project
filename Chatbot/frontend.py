@@ -10,7 +10,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 # --- Configuration ---
 # URL of your FastAPI backend. Make sure this matches where your FastAPI app is running.
-FASTAPI_URL = "http://localhost:8000/chat"
+FASTAPI_URL = "http://localhost:8001/chat"
 APP_TITLE = "LocalGenius Chat"
 APP_DESCRIPTION = "Real-time AI conversation powered by local LLMs via Ollama and FastAPI."
 
